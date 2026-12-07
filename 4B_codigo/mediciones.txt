@@ -1,0 +1,15 @@
+pdf_paginas=7
+video_duracion_s=114.042667 pistas=video:h264,audio:aac
+duracion_video_h264_s=114.000000 duracion_audio_aac_s=114.042667
+volumedetect mean_volume: -18.0 dB max_volume: -3.7 dB
+voz=sintetica_Monica_macos ritmo_configurado_palabras_min=145 pausa_minima_s=2
+macOS=27.2.1 FFmpeg_ffprobe=9.0.2 Poppler=26.07.0
+tramos=7 transiciones=6
+lamina=1 marca=0:00 inicio_s=0 audio_s=7.084218 tramo_s=10 volumedetect mean_volume: -19.0 dB max_volume: -4.9 dB ssim_con_pdf=0.999684
+lamina=2 marca=0:10 inicio_s=10 audio_s=20.061769 tramo_s=23 volumedetect mean_volume: -17.9 dB max_volume: -5.0 dB ssim_con_pdf=0.999711
+lamina=3 marca=0:33 inicio_s=33 audio_s=12.018458 tramo_s=15 volumedetect mean_volume: -18.2 dB max_volume: -5.2 dB ssim_con_pdf=0.999745
+lamina=4 marca=0:48 inicio_s=48 audio_s=12.830703 tramo_s=15 volumedetect mean_volume: -17.9 dB max_volume: -5.1 dB ssim_con_pdf=0.999711
+lamina=5 marca=1:03 inicio_s=63 audio_s=12.765896 tramo_s=15 volumedetect mean_volume: -17.9 dB max_volume: -4.8 dB ssim_con_pdf=0.999748
+lamina=6 marca=1:18 inicio_s=78 audio_s=13.666848 tramo_s=16 volumedetect mean_volume: -18.0 dB max_volume: -4.8 dB ssim_con_pdf=0.999738
+lamina=7 marca=1:34 inicio_s=94 audio_s=17.182358 tramo_s=20 volumedetect mean_volume: -17.7 dB max_volume: -3.7 dB ssim_con_pdf=0.999728
+captura=captura-lamina-2.png lamina=2 extraccion_s=11 marca_inicio_lamina_s=10

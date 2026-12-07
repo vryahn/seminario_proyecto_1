@@ -1,0 +1,18 @@
+            Evidencia de creación de la base de datos
+                            Seminario de proyecto I · Unidad 4
+                              Alex Rivera (identidad ficticia)
+                           Abrir el video local de demostración
+
+Ensayo con datos sintéticos. El video muestra el archivo, su tamaño, el gestor y la consulta
+de observaciones al reabrir.
+
+
+
+
+       Figura 1: Fotograma del video local. Archivo SQLite y peso medido en bytes.
+
+
+
+
+                                             1
+

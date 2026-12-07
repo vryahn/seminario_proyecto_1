@@ -1,0 +1,109 @@
+    Confirmación de avisos de nivel bajo
+Seminario de proyecto I · Unidad 4 · Presentación final
+
+
+            Alex Rivera — identidad ficticia
+
+     INFOTEC · Maestría en Ciencia de Datos e Información
+
+
+         Video de ensayo local · voz sintética
+
+
+
+
+                                                            1/7
+Problema y alcance
+
+
+
+    ▶ La lectura inicial puede caer por ruido y generar una inspección innecesaria si el
+      personal actúa ante el aviso.
+    ▶ Confirmar al cierre puede evitar ese aviso y también omitir una baja real.
+    ▶ Una cisterna de ensayo, ventanas sintéticas con dos lecturas y nivel de referencia
+      separado.
+    ▶ El estudio compara avisos. La intervención y su costo quedan fuera de la medición.
+
+
+
+
+                                                                                           2/7
+Congruencia general
+
+
+
+   Objetivo. Comparar la regla simple y la doble sobre las mismas ventanas sintéticas de
+   una cisterna, mediante falsos avisos, detecciones y omisiones.
+   Pregunta. ¿Difieren en falsos avisos de normales ruidosas, detecciones de bajas
+   estables u omisiones de bajas ruidosas?
+   Hipótesis. Espero menos falsos avisos en normales ruidosas, igual detección en bajas
+   estables y más omisiones en bajas ruidosas con la doble.
+
+
+
+
+                                                                                           3/7
+Tres contrastes específicos
+
+
+   Grupo elegible              Qué se compara                    Hipótesis con doble
+   Normal ruidosa              Falsos avisos                     Menos
+   Baja estable                Detecciones                       Igual
+   Baja ruidosa                Omisiones                         Más
+   Pregunta por grupo. ¿Qué diferencia hay entre reglas para ese indicador?
+   Divide el conteo de eventos entre las ventanas del grupo de su fila. Los tamaños de los
+   grupos pueden coincidir.
+
+
+
+
+                                                                                             4/7
+Variables y arquitectura
+
+
+   ventanas. Identificador, escenario, estado de referencia, altura de referencia y lecturas
+   en centímetros.
+   resultados. El identificador de ventana y la regla forman la clave. Cada par guarda un
+   aviso: cero o uno.
+   Regla simple. Lectura inicial inferior a 40 cm. Doble. Ambas lecturas inferiores a 40
+   cm.
+   Estabilidad. La diferencia de cada lectura respecto a la referencia es como máximo 4
+   cm.
+
+
+
+
+                                                                                               5/7
+Viabilidad y cotejo manual
+
+
+   SQLite une cada ventana a dos evaluaciones. Valida vínculo, par único y aviso binario.
+   En B, la referencia es 55 cm y las lecturas son 32 y 54 cm. Solo la simple da un falso
+   aviso.
+   Indicador y grupo                    Simple   Doble
+   Falsos avisos en normales ruidosas    1/1      0/1
+   Detecciones en bajas estables         1/1      1/1
+   Omisiones en bajas ruidosas           0/1      1/1
+
+
+
+
+                                                                                            6/7
+Alcance y contraste futuro
+
+
+     ▶ Las ventanas del cotejo se fijaron a mano.
+     ▶ Si se usa un generador, anotar semilla, parámetros y registros de ajuste.
+     ▶ Contraste externo pendiente: ventanas reservadas de campo, referencia
+       independiente y las mismas reglas.
+
+
+
+   Wagner et al. (2006). Guidelines and standard procedures for continuous water-quality monitors. U.S.
+   Geological Survey. doi:10.3133/tm1D3
+
+
+
+
+                                                                                                          7/7
+

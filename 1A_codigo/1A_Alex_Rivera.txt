@@ -1,0 +1,51 @@
+                                                                 1
+
+
+
+
+Confirmación de avisos de nivel bajo en una cisterna de ensayo
+                Alex Rivera (identidad ficticia)
+    Maestría en Ciencia de Datos e Información, INFOTEC
+       Seminario de proyecto I · Unidad 1 · Actividad 1A
+         Docencia de Seminario de proyecto I (ensayo)
+                     23 de agosto de 2026
+                 Abrir la copia local de lectura
+                                                                                                       2
+
+
+                Confirmación de avisos de nivel bajo en una cisterna de ensayo
+       En un banco de mantenimiento, un aviso de nivel bajo pide inspeccionar una cisterna. Una
+lectura inicial baja por ruido puede provocar una inspección innecesaria. Esperar una segunda
+lectura puede evitarla y también dejar sin aviso un nivel bajo si el sensor al cierre marca un valor
+más alto. La incertidumbre es cuándo cambia ese balance al pasar de una regla inmediata a una
+confirmada.
+                                            Justificación
+       La comparación ayuda a elegir qué regla probar primero en campo. El monitoreo conti-
+nuo exige documentar inspección y calibración del instrumento (Wagner et al., 2006). Freeman et
+al. (2004) describen cómo el registro electrónico permite obtener lecturas frecuentes de nivel. Eso
+respalda el uso de dos lecturas por ventana. Una referencia separada permitirá identificar avisos
+incorrectos. El costo de inspección sigue sin medir.
+                                            Delimitación
+       El ensayo se limita a ventanas sintéticas completas de una cisterna ficticia durante una co-
+rrida. Cada ventana tiene una lectura inicial, otra al cierre y un nivel de referencia. Se clasifica
+como baja si la referencia es inferior al umbral fijado. Se aplica cada regla a las mismas venta-
+nas y se cuentan falsos avisos entre las normales y omisiones entre las bajas. Se excluyen costos y
+extrapolación a campo. Un piloto futuro usaría ventanas ajenas al ajuste y una referencia indepen-
+diente. Compararía ambas reglas con márgenes fijados de antemano.
+                                          Objetivo general
+       Comparar los falsos avisos y las omisiones de una regla simple y una de confirmación
+doble en ventanas sintéticas de vigilancia de una cisterna de ensayo, para determinar en qué con-
+diciones se intercambian ambos errores.
+                                                                                                   3
+
+
+                                           Referencias
+Freeman, L. A., Carpenter, M. C., Rosenberry, D. O., Rousseau, J. P., Unger, R., & McLean, J.
+       S. (2004). Use of submersible pressure transducers in water-resources investigations
+       (Techniques of Water-Resources Investigations 08-A3). U.S. Geological Survey. https:
+       //doi.org/10.3133/twri08A3
+Wagner, R. J., Boulger, R. W., Jr., Oblinger, C. J., & Smith, B. A. (2006). Guidelines and stan-
+       dard procedures for continuous water-quality monitors: Station operation, record compu-
+       tation, and data reporting (Techniques and Methods 1-D3, Version 1.0). U.S. Geological
+       Survey. https://doi.org/10.3133/tm1D3
+
